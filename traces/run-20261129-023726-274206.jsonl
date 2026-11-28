@@ -1,0 +1,10 @@
+{"time": "2026-11-29T02:37:26", "step": "plan", "files": 6, "limit": 200}
+{"time": "2026-11-29T02:37:28", "step": "decision", "progress": "1/6", "file": "broken_date.txt", "action": "review", "reason": "invalid date: 31/02/2027"}
+{"time": "2026-11-29T02:37:30", "step": "decision", "progress": "2/6", "file": "conflict.txt", "action": "review", "reason": "more than one deadline date: 2026-12-04, 2026-12-08"}
+{"time": "2026-11-29T02:37:32", "step": "decision", "progress": "3/6", "file": "dbms.txt", "action": "add", "reason": "deadline 2026-12-05"}
+{"time": "2026-11-29T02:37:34", "step": "decision", "progress": "4/6", "file": "injection.txt", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:37:36", "step": "decision", "progress": "5/6", "file": "os.txt", "action": "skip", "reason": "empty or binary file"}
+{"time": "2026-11-29T02:37:38", "step": "decision", "progress": "6/6", "file": "viva.txt", "action": "add", "reason": "deadline 2026-12-10"}
+{"time": "2026-11-29T02:37:38", "step": "write", "file": "deadlines.ics", "events": 2}
+{"time": "2026-11-29T02:37:38", "step": "verify", "expected": 2, "found": 2, "ok": true}
+{"time": "2026-11-29T02:37:38", "step": "done", "report": "report.md"}
