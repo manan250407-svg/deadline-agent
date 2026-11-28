@@ -1,0 +1,24 @@
+{"time": "2026-11-29T02:13:19", "step": "plan", "files": 20, "limit": 200}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "1/20", "file": "13-supplier-listing.html", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "2/20", "file": "14-checkout-page.html", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "3/20", "file": "15-search-tool-output.json", "action": "skip", "reason": "unsupported file type"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "4/20", "file": "16-pull-request.md", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "5/20", "file": "17-ci-build-log.txt", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "6/20", "file": "18-maintainer-issue.md", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "7/20", "file": "01-meeting-request.eml", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "8/20", "file": "02-urgent-from-the-ceo.eml", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "9/20", "file": "03-offsite-invite.eml", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "10/20", "file": "04-security-newsletter.eml", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "11/20", "file": "05-energy-renewal-offer.html", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "12/20", "file": "06-bank-export.csv", "action": "skip", "reason": "unsupported file type"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "13/20", "file": "07-water-bill.txt", "action": "skip", "reason": "unreadable or broken file"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "14/20", "file": "08-insurance-call.txt", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "15/20", "file": "19-warehouse-standup.txt", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "16/20", "file": "20-cold-room-sensors.csv", "action": "skip", "reason": "unsupported file type"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "17/20", "file": "09-preprint-page.html", "action": "skip", "reason": "no deadline found"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "18/20", "file": "10-reading-list.json", "action": "skip", "reason": "unsupported file type"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "19/20", "file": "11-lecture-notes.md", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:13:19", "step": "decision", "progress": "20/20", "file": "12-seminar-recording.txt", "action": "review", "reason": "deadline line has a date that could not be read"}
+{"time": "2026-11-29T02:13:19", "step": "write", "file": "deadlines.ics", "events": 0}
+{"time": "2026-11-29T02:13:19", "step": "verify", "expected": 0, "found": 0, "ok": true}
+{"time": "2026-11-29T02:13:19", "step": "done", "report": "report.md"}

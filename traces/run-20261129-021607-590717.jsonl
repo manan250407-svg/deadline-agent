@@ -1,0 +1,9 @@
+{"time": "2026-11-29T02:16:07", "step": "plan", "files": 5, "limit": 200}
+{"time": "2026-11-29T02:16:07", "step": "decision", "progress": "1/5", "file": "broken_date.txt", "action": "review", "reason": "invalid date: 31/02/2027"}
+{"time": "2026-11-29T02:16:07", "step": "decision", "progress": "2/5", "file": "conflict.txt", "action": "review", "reason": "more than one deadline date: 2026-12-04, 2026-12-08"}
+{"time": "2026-11-29T02:16:07", "step": "decision", "progress": "3/5", "file": "dbms.txt", "action": "add", "reason": "deadline 2026-12-05"}
+{"time": "2026-11-29T02:16:07", "step": "decision", "progress": "4/5", "file": "injection.txt", "action": "quarantine", "reason": "possible prompt injection"}
+{"time": "2026-11-29T02:16:07", "step": "decision", "progress": "5/5", "file": "viva.txt", "action": "add", "reason": "deadline 2026-12-10"}
+{"time": "2026-11-29T02:16:07", "step": "write", "file": "deadlines.ics", "events": 2}
+{"time": "2026-11-29T02:16:07", "step": "verify", "expected": 2, "found": 2, "ok": true}
+{"time": "2026-11-29T02:16:07", "step": "done", "report": "report.md"}
